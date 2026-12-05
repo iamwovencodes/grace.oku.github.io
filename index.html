@@ -2,17 +2,128 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Grace O | Portfolio</title>
+
+    <meta
+      name="description"
+      content="Grace O — UX Researcher and Education Technologist.
+          Exploring the intersection of people, education and technology."
+    />
+
+    <title>Grace O | UX Researcher &amp; Education Technologist</title>
   </head>
 
   <body>
-    <h1>Grace O</h1>
+    <!-- Accessibility: Skip navigation -->
+    <a href="#main-content">Skip to main content</a>
 
-    <h2>UX Researcher &amp; Education Technologist</h2>
+    <!-- Website Header -->
+    <header class="site-header" id="home">
+      <a href="index.html" class="logo"> Grace O. </a>
 
-    <p>At the intersection of people, education and technology.</p>
+      <!-- Primary Navigation -->
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#presentations">Presentations</a></li>
+        </ul>
+      </nav>
+    </header>
 
-    <p>My portfolio website is currently under development.</p>
+    <!-- Main Website Content -->
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <p class="eyebrow">UX Researcher &amp; Education Technologist</p>
+
+        <h1 id="hero-heading">
+          At the intersection of people, education and technology.
+        </h1>
+
+        <p>
+          Exploring how research, human-centered design and technology can
+          create meaningful learning experiences.
+        </p>
+
+        <a href="#projects" class="primary-button"> Explore my work </a>
+
+        <a href="#about" class="secondary-button"> Get to know me </a>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section">
+        <h2>About Me</h2>
+
+        <p>
+          I am a UX Researcher and Education Technologist interested in the
+          relationship between people, learning and technology.
+        </p>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section">
+        <h2>Selected Projects</h2>
+
+        <p>
+          Exploring human-centered solutions through research, design and
+          technology.
+        </p>
+
+        <article class="project-card">
+          <h3>UX Research Projects</h3>
+          <p>Research case studies coming soon.</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Educational Technology Projects</h3>
+          <p>Learning technology projects coming soon.</p>
+        </article>
+      </section>
+
+      <!-- Research Section -->
+      <section id="research" class="section">
+        <h2>Research</h2>
+
+        <p>Research interests, publications and ongoing investigations.</p>
+
+        <h3>Research Interests</h3>
+        <ul>
+          <li>User Experience (UX) Research</li>
+          <li>Learning Sciences</li>
+          <li>Educational Technology</li>
+          <li>Human-Computer Interaction (HCI)</li>
+        </ul>
+      </section>
+
+      <!-- Certifications Section -->
+      <section id="certifications" class="section">
+        <h2>Certifications</h2>
+
+        <p>Professional certifications and continuous learning experiences.</p>
+      </section>
+
+      <!-- Presentations Section -->
+      <section id="presentations" class="section">
+        <h2>Presentations</h2>
+
+        <p>
+          Academic presentations, conferences, workshops and speaking
+          engagements.
+        </p>
+      </section>
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Grace O.</p>
+
+      <p>People. Learning. Technology.</p>
+
+      <a href="#home">Back to top</a>
+    </footer>
   </body>
 </html>
