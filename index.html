@@ -12,18 +12,20 @@
     />
 
     <title>Grace O | UX Researcher &amp; Education Technologist</title>
+    <link rel="stylesheet" href="css/style.css" />
   </head>
 
   <body>
     <!-- Accessibility: Skip navigation -->
-    <a href="#main-content">Skip to main content</a>
+    <a href="#main-content" class="skip-link"> Skip to main content </a>
 
     <!-- Website Header -->
-    <header class="site-header" id="home">
-      <a href="index.html" class="logo"> Grace O. </a>
 
-      <!-- Primary Navigation -->
-      <nav aria-label="Main navigation">
+    <!-- Website Navigation -->
+    <header class="site-header" id="home">
+      <a href="index.html" class="logo" aria-label="Grace O — Home"> GO. </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
@@ -35,23 +37,50 @@
     </header>
 
     <!-- Main Website Content -->
-    <main id="main-content">
+    <main id="main-content" tabindex="-1">
+      <!-- Personal Wordmark -->
+      <div class="wordmark">
+        <p aria-hidden="true">Grace O.</p>
+      </div>
       <!-- Hero Section -->
       <section class="hero" aria-labelledby="hero-heading">
-        <p class="eyebrow">UX Researcher &amp; Education Technologist</p>
+        <!-- Left Column: Professional Portrait -->
+        <figure class="hero-image">
+          <img
+            src="assets/images/portrait.png"
+            alt="Professional portrait of Grace O."
+            width="1248"
+            height="1248"
+          />
 
-        <h1 id="hero-heading">
-          At the intersection of people, education and technology.
-        </h1>
+          <figcaption>People. Learning. Technology.</figcaption>
+        </figure>
 
-        <p>
-          Exploring how research, human-centered design and technology can
-          create meaningful learning experiences.
-        </p>
+        <!-- Right Column: Professional Introduction -->
+        <div class="hero-content">
+          <p class="eyebrow">UX Researcher &amp; Education Technologist</p>
 
-        <a href="#projects" class="primary-button"> Explore my work </a>
+          <h1 id="hero-heading">
+            At the intersection of people, education and technology.
+          </h1>
 
-        <a href="#about" class="secondary-button"> Get to know me </a>
+          <p class="hero-description">
+            Exploring how research, human-centered design and technology can
+            create meaningful learning experiences.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="primary-button">
+              Explore my work
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a href="#about" class="secondary-button">
+              Get to know me
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
       </section>
 
       <!-- About Section -->
