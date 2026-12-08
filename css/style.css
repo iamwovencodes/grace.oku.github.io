@@ -462,8 +462,20 @@ a:focus-visible {
   margin-top: 40px;
 }
 
-.project-card {
-  min-width: 0;
+/* Project case study links */
+
+.project-card h3 a {
+  text-decoration: none;
+}
+
+.project-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.case-study-link {
+  font-weight: 600;
+  color: var(--accent);
+  text-underline-offset: 4px;
 }
 
 .project-visual {
@@ -896,4 +908,38 @@ body {
   .project-card:hover .project-visual img {
     transform: none;
   }
+}
+
+/* ========================================
+   17. PROFESSIONAL BIOGRAPHY
+   ======================================== */
+
+.about-content .bio-lead {
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.about-content p:not(.bio-lead) {
+  color: var(--muted-text);
+  max-width: 65ch;
+}
+
+/* ========================================
+   21. CASE STUDY NAVIGATION
+   ======================================== */
+
+.project-card h3 a {
+  text-decoration: none;
+}
+
+.project-card h3 a:hover {
+  text-decoration: underline;
+}
+
+.case-study-link {
+  font-weight: 600;
+  color: var(--accent);
+  text-underline-offset: 4px;
 }
