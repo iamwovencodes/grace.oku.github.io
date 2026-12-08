@@ -322,3 +322,465 @@ a:focus-visible {
     animation: none !important;
   }
 }
+
+/* ========================================
+   07. SHARED SECTION DESIGN SYSTEM
+   ======================================== */
+
+:root {
+  --section-spacing: clamp(48px, 8vw, 112px);
+  --heading-size: clamp(2rem, 4.5vw, 4rem);
+  --muted-text: #55554f;
+}
+
+.section {
+  padding: var(--section-spacing) 0;
+}
+
+.section-label {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: var(--heading-size);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  margin-bottom: 24px;
+}
+
+.section-intro {
+  max-width: 60ch;
+  color: var(--muted-text);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* ========================================
+   08. ABOUT SECTION
+   ======================================== */
+
+.about-layout {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.85fr)
+    minmax(0, 1.15fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+}
+
+.about-tagline {
+  color: var(--accent);
+  font-size: 16px;
+  font-style: italic;
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+.about-focus span {
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 8px 16px;
+  font-size: 13px;
+}
+
+/* ========================================
+   09. PROJECT GALLERY
+   ======================================== */
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 40px;
+}
+
+.project-card {
+  min-width: 0;
+}
+
+.project-visual {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+
+.visual-ux {
+  background-color: #ded5ca;
+  color: #8e4d38;
+}
+
+.visual-edtech {
+  background-color: #cdd2c5;
+  color: #526048;
+}
+
+.project-visual span {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.07em;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-visual span {
+  transform: scale(1.06);
+}
+
+.project-category {
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.project-card h3 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  letter-spacing: -0.03em;
+  margin-bottom: 12px;
+}
+
+.project-description {
+  color: var(--muted-text);
+  line-height: 1.7;
+}
+
+.project-status {
+  display: inline-block;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* ========================================
+   10. RESEARCH SECTION
+   ======================================== */
+
+.research {
+  background-color: var(--text);
+  color: var(--background);
+  padding: var(--section-spacing) clamp(24px, 5vw, 64px);
+  border-top: none;
+}
+
+.research .section-label {
+  color: #d4a18e;
+}
+
+.research .section-intro {
+  color: #c5c3ba;
+}
+
+.research-list {
+  margin-top: 40px;
+}
+
+.research-item {
+  border-top: 1px solid #55554f;
+}
+
+.research-item:last-child {
+  border-bottom: 1px solid #55554f;
+}
+
+.research-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+
+  padding: 24px 0;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: 500;
+
+  cursor: pointer;
+  list-style: none;
+}
+
+.research-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.research-item summary::after {
+  content: "+";
+  font-size: 24px;
+  font-weight: 400;
+}
+
+.research-item[open] summary::after {
+  content: "−";
+}
+
+.research-item summary:focus-visible {
+  outline: 2px solid #d4a18e;
+  outline-offset: 4px;
+}
+
+.research-content {
+  color: #c5c3ba;
+  line-height: 1.8;
+  padding-bottom: 24px;
+}
+
+/* ========================================
+   11. CERTIFICATIONS
+   ======================================== */
+
+.certification-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.certification-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  padding: 28px;
+  border: 1px solid var(--border);
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.certification-card:hover {
+  background-color: #efede7;
+  border-color: var(--accent);
+}
+
+.credential-number {
+  color: var(--accent);
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 36px;
+}
+
+.certification-card h3 {
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  margin-bottom: 12px;
+}
+
+.certification-card p {
+  color: var(--muted-text);
+  font-size: 14px;
+}
+
+/* ========================================
+   12. PRESENTATIONS
+   ======================================== */
+
+.presentation-list {
+  margin-top: 40px;
+}
+
+.presentation-item {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+
+  padding: 28px 0;
+  border-top: 1px solid var(--border);
+}
+
+.presentation-item:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.presentation-index {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+.presentation-info h3 {
+  font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.presentation-info p {
+  color: var(--muted-text);
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.presentation-type {
+  font-size: 12px;
+  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  padding: 8px 14px;
+}
+
+/* ========================================
+   13. WEBSITE FOOTER
+   ======================================== */
+
+.site-footer {
+  width: 100%;
+  background-color: var(--text);
+  color: var(--background);
+  padding: 64px 0 24px;
+}
+
+.footer-inner {
+  width: min(1200px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.footer-label {
+  color: #d4a18e;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.site-footer h2 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  margin-bottom: 24px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-nav a {
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-nav a:hover {
+  color: #d4a18e;
+}
+
+.footer-wordmark {
+  font-size: clamp(3rem, 14vw, 11rem);
+  font-weight: 800;
+  letter-spacing: -0.075em;
+  line-height: 1;
+  text-transform: uppercase;
+  margin: 48px 0 24px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  padding-top: 24px;
+  border-top: 1px solid #55554f;
+  font-size: 13px;
+}
+
+.site-footer a:focus-visible {
+  outline-color: #d4a18e;
+}
+
+/* ========================================
+   14. SECTION RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 768px) {
+  .section,
+  .footer-inner {
+    width: calc(100% - 32px);
+  }
+
+  .site-footer {
+    width: 100%;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .about-content p {
+    font-size: 16px;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .section-intro {
+    font-size: 16px;
+  }
+
+  .presentation-item {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .presentation-type {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .footer-wordmark {
+    margin-top: 32px;
+  }
+}
+
+@media (max-width: 400px) {
+  .research {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .certification-card {
+    padding: 20px;
+  }
+
+  .footer-nav {
+    gap: 16px;
+  }
+}
+
+/* Respect user motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  .project-visual span,
+  .certification-card {
+    transition: none;
+  }
+
+  .project-card:hover .project-visual span {
+    transform: none;
+  }
+}
