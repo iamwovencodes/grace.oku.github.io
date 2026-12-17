@@ -1,9 +1,0 @@
-/* Visual storytelling layer; load after case-study.css. */
-.case-page .case-hero-photos { display:grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; background: var(--surface,#efede7); }
-.case-page .case-hero-photos img { display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:contain; background:var(--surface,#efede7); }
-.case-page .case-photo-cover figcaption, .case-page .research-photo figcaption { font-size:13px; line-height:1.55; color:var(--case-muted,#55554f); margin-top:12px; }
-.case-page .research-photo-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; margin-top:28px; }
-.case-page .research-photo { margin:0; min-width:0; }
-.case-page .research-photo img { display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:contain; background:var(--surface,#efede7); }
-.case-page .research-process-grid img { aspect-ratio:4/3; }
-@media(max-width:600px) { .case-page .case-hero-photos, .case-page .research-photo-grid { grid-template-columns:1fr; } .case-page .research-process-grid img { aspect-ratio:auto; } }
