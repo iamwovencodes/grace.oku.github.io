@@ -29,31 +29,31 @@
          NAVIGATION HEADER
          ======================================== -->
 
-    <header class="inner-header">
+    <header class="inner-header" id="top">
       <a href="index.html" class="inner-logo" aria-label="Grace O. — Homepage">
         GO.
       </a>
 
       <nav class="inner-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="about.html">About</a></li>
-
-          <a href="projects.html">Projects</a>
-
           <li>
-            <a href="research.html"> Research </a>
+            <a href="about.html" aria-current="page">About</a>
           </li>
 
           <li>
-            <a href="index.html#certifications"> Certifications </a>
+            <a href="projects.html">Projects</a>
           </li>
 
           <li>
-            <a href="index.html#presentations"> Presentations </a>
+            <a href="research.html">Research</a>
           </li>
 
           <li>
-            <a href="index.html#contact"> Contact </a>
+            <a href="presentations.html">Presentations</a>
+          </li>
+
+          <li>
+            <a href="index.html#contact">Contact</a>
           </li>
         </ul>
       </nav>
@@ -82,7 +82,7 @@
         </figure>
 
         <div class="about-biography">
-          <p class="inner-eyebrow">01 / Hello, I'm Grace.</p>
+          <p class="inner-eyebrow">Hello, I'm Grace.</p>
 
           <h1 id="bio-heading" class="inner-section-title">
             Understanding people.
@@ -119,7 +119,7 @@
             needs.
           </p>
 
-          <a href="index.html#research" class="inner-text-link">
+          <a href="research.html" class="inner-text-link">
             Explore my research
             <span aria-hidden="true">↗</span>
           </a>
@@ -131,7 +131,7 @@
              ======================================== -->
 
       <section class="inner-section" aria-labelledby="expertise-heading">
-        <p class="inner-eyebrow">02 / What I do</p>
+        <p class="inner-eyebrow"> What I do</p>
 
         <h2 id="expertise-heading" class="inner-section-title">
           Where my <em>expertise meets.</em>
@@ -141,7 +141,7 @@
           <!-- Expertise 01 -->
 
           <article class="expertise-card">
-            <p class="expertise-number">01</p>
+            <p class="expertise-number"></p>
 
             <h3>UX Research</h3>
 
@@ -162,7 +162,7 @@
           <!-- Expertise 02 -->
 
           <article class="expertise-card">
-            <p class="expertise-number">02</p>
+            <p class="expertise-number"></p>
 
             <h3>Educational Technology</h3>
 
@@ -182,7 +182,7 @@
           <!-- Expertise 03 -->
 
           <article class="expertise-card">
-            <p class="expertise-number">03</p>
+            <p class="expertise-number"></p>
 
             <h3>Learning Experience Design</h3>
 
@@ -201,7 +201,7 @@
           <!-- Expertise 04 -->
 
           <article class="expertise-card">
-            <p class="expertise-number">04</p>
+            <p class="expertise-number"></p>
 
             <h3>Digital Product Design</h3>
 
@@ -228,7 +228,7 @@
         class="inner-section philosophy-section"
         aria-labelledby="philosophy-heading"
       >
-        <p class="inner-eyebrow">03 / Research philosophy</p>
+        <p class="inner-eyebrow"> Research philosophy</p>
 
         <h2 id="philosophy-heading" class="inner-section-title">
           Technology should begin with <em>people.</em>
@@ -299,42 +299,24 @@
         </a>
       </section>
 
-      <!-- ========================================
-             CENTRAL RESEARCH QUESTION
-             ======================================== -->
-
-      <section
-        class="research-statement"
-        aria-label="Central research question"
-      >
-        <p class="inner-eyebrow">The question driving my research</p>
-
-        <p class="research-statement-text">
-          How do educational technologies work,
-          <em>for whom,</em>
-          and under what conditions?
-        </p>
-      </section>
-    </main>
+     
 
     <!-- ========================================
          CONTACT AND FOOTER
          ======================================== -->
 
     <footer class="inner-footer">
-      <p>Have something in mind?</p>
-
-      <h2>Let's connect.</h2>
-
-      <a href="index.html#contact">
-        Get in touch
-        <span aria-hidden="true">↗</span>
-      </a>
-
       <div class="inner-footer-bottom">
         <p>&copy; 2026 Grace O.</p>
 
-        <a href="index.html"> Return home </a>
+        <div class="footer-navigation-actions">
+          <a href="index.html">Return home</a>
+
+          <a href="#top">
+            Back to top
+            <span aria-hidden="true">↑</span>
+          </a>
+        </div>
       </div>
     </footer>
   </body>

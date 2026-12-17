@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>An Attention Object | Grace O. — UX Research</title>
 
     <meta
@@ -18,21 +21,29 @@
   </head>
   <body class="case-page">
     <a class="skip-link" href="#main-content">Skip to main content</a>
-    <header class="case-header">
-      <a class="case-logo" href="index.html" aria-label="Grace O. home">GO.</a>
+
+    <header class="case-header" id="top">
+      <a class="case-logo" href="index.html" aria-label="Grace O. home">
+        GO.
+      </a>
+
       <nav aria-label="Main navigation">
-        <a href="index.html#about">About</a>
-        <a href="index.html#projects" aria-current="true">Projects</a>
-        <a href="index.html#research">Research</a>
-        <a href="index.html#certifications">Certifications</a>
-        <a href="index.html#presentations">Presentations</a>
+        <a href="about.html">About</a>
+
+        <a href="projects.html">Projects</a>
+
+        <a href="research.html">Research</a>
+
+        <a href="presentations.html">Presentations</a>
+
         <a href="index.html#contact">Contact</a>
       </nav>
     </header>
+
     <main id="main-content" tabindex="-1" class="case-main">
-      <a class="case-back" href="index.html#projects">← Selected work</a>
+      <a class="case-back" href="research.html"> ← Back to research </a>
       <div class="case-hero">
-        <p class="case-kicker">01 / UX research · HCI · Tangible interaction</p>
+        <p class="case-kicker">UX research · HCI · Tangible interaction</p>
         <h1>An Attention <em>Object.</em></h1>
         <p class="case-subtitle">
           Exploring focus and calmness through participatory design and tangible
@@ -77,7 +88,7 @@
         </dl>
       </div>
       <section class="case-section" aria-labelledby="problem">
-        <p class="case-kicker">01 / Context</p>
+        <p class="case-kicker">Context</p>
         <div>
           <h2 id="problem">
             What if people could design their own tools for attention?
@@ -97,7 +108,7 @@
         </div>
       </section>
       <section class="case-section" aria-labelledby="questions">
-        <p class="case-kicker">02 / Research questions</p>
+        <p class="case-kicker">Research questions</p>
         <div>
           <h2 id="questions">Three questions guided the study.</h2>
           <ol class="case-questions">
@@ -117,7 +128,7 @@
         </div>
       </section>
       <section class="case-section" aria-labelledby="method">
-        <p class="case-kicker">03 / Methodology</p>
+        <p class="case-kicker">Methodology</p>
         <div>
           <h2 id="method">Designing with participants, not just for them.</h2>
           <p>
@@ -158,7 +169,7 @@
         </div>
       </section>
       <section class="case-findings" aria-labelledby="findings">
-        <p class="case-kicker">04 / Key findings</p>
+        <p class="case-kicker">Key findings</p>
         <h2 id="findings">The rhythm of light mattered.</h2>
         <p>
           Participants reported different experiences depending on how the LEDs
@@ -224,7 +235,7 @@
         </div>
       </section>
       <section class="case-section" aria-labelledby="implications">
-        <p class="case-kicker">05 / Proposed design implications</p>
+        <p class="case-kicker">Proposed design implications</p>
         <div>
           <h2 id="implications">Design for agency, comfort and context.</h2>
           <p>
@@ -254,7 +265,7 @@
         </div>
       </section>
       <section class="case-section" aria-labelledby="reflection">
-        <p class="case-kicker">06 / Limitations and next steps</p>
+        <p class="case-kicker">Limitations and next steps</p>
         <div>
           <h2 id="reflection">
             Promising directions, not proof of effectiveness.
@@ -287,9 +298,7 @@
         aria-labelledby="participant-gallery-title"
       >
         <div class="participant-gallery-header">
-          <p class="participant-gallery-label">
-            07 / Participant-Created Objects
-          </p>
+          <p class="participant-gallery-label">Participant-Created Objects</p>
 
           <div>
             <h2 id="participant-gallery-title">Designed by participants.</h2>
@@ -379,13 +388,21 @@
       </section>
 
       <div class="case-end">
-        <a href="index.html#projects">← Back to selected work</a>
+        <div class="case-end">
+          <a href="research.html">← Back to research</a>
+        </div>
       </div>
     </main>
+
     <footer class="case-footer">
       <div>
         <p>People. Learning. Technology.</p>
-        <a href="index.html">Grace O. / Home ↗</a>
+
+        <span class="footer-navigation-actions">
+          <a href="index.html"> </a>
+
+          <a href="#top"> Back to top ↑ </a>
+        </span>
       </div>
     </footer>
   </body>

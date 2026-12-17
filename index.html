@@ -1,8 +1,6 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Homepage metadata -->
-
     <meta charset="UTF-8" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -18,9 +16,8 @@
 
     <meta name="theme-color" content="#F7F6F2" />
 
-    <title>Grace O | UX Researcher &amp; Education Technologist</title>
-    <link rel="stylesheet" href="css/style.css" />
     <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
     <link rel="stylesheet" href="css/style.css" />
 
     <link rel="stylesheet" href="css/case-study.css" />
@@ -41,11 +38,8 @@
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="research.html">Research</a></li>
-          <li><a href="#certifications">Certifications</a></li>
-          <li><a href="#presentations">Presentations</a></li>
-          <li>
-            <a href="#contact">Contact</a>
-          </li>
+          <li><a href="presentations.html">Presentations</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </header>
@@ -88,120 +82,17 @@
           </p>
 
           <div class="hero-actions">
-            <a href="index.html#projects" class="btn-primary">
+            <a href="projects.html" class="btn-primary">
               Explore my work
               <span aria-hidden="true">↗</span>
             </a>
 
-            <a href="#about" class="secondary-button">
+            <a href="about.html" class="secondary-button">
               Get to know me
               <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
-      </section>
-
-      <!-- Research Section -->
-      <section id="research" class="section research">
-        <div class="research-inner">
-          <p class="section-label">03 / Research</p>
-
-          <h2 class="section-title">Questions worth exploring.</h2>
-
-          <p class="section-intro">
-            Investigating the intersection of human experience, learning and
-            technology.
-          </p>
-
-          <div class="research-list">
-            <details class="research-item" open>
-              <summary>Research interests</summary>
-
-              <div class="research-content">
-                <ul>
-                  <li>
-                    Human-Technology Interaction in Learning: Designing and
-                    evaluating emerging technologies (such as AR and AI) for
-                    real-world classrooms and learners.
-                  </li>
-                  <li>
-                    Applied Learning Sciences: Translating how people think,
-                    retain information, and stay motivated into evidence-based
-                    product features.
-                  </li>
-                  <li>
-                    UX Research in Learning Contexts: Using mixed-methods user
-                    research to uncover learner needs, friction points, and
-                    usability barriers.
-                  </li>
-                </ul>
-              </div>
-            </details>
-
-            <details class="research-item">
-              <summary>Publications</summary>
-
-              <div class="research-content">
-                <p>
-                  Publications and scholarly contributions will be added here.
-                </p>
-              </div>
-            </details>
-
-            <details class="research-item">
-              <summary>Ongoing research</summary>
-
-              <div class="research-content">
-                <p>
-                  Current investigations, research questions and work in
-                  progress.
-                </p>
-              </div>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <!-- Certifications Section -->
-      <section id="certifications" class="section certifications">
-        <p class="section-label">04 / Certifications</p>
-
-        <h2 class="section-title">Always learning.</h2>
-
-        <p class="section-intro">
-          Professional development, continuous learning and building
-          interdisciplinary expertise.
-        </p>
-
-        <div class="certification-grid">
-          <article class="certification-card">
-            <span class="credential-number">01</span>
-            <h3>Research</h3>
-            <p>Research-related credentials to add.</p>
-          </article>
-
-          <article class="certification-card">
-            <span class="credential-number">02</span>
-            <h3>Education</h3>
-            <p>Education-related credentials to add.</p>
-          </article>
-
-          <article class="certification-card">
-            <span class="credential-number">03</span>
-            <h3>Technology</h3>
-            <p>Technology-related credentials to add.</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- Presentations Section -->
-      <section id="presentations" class="section">
-        <h2>Presentations</h2>
-
-        <p>
-          Academic presentations, conferences, workshops and speaking
-          engagements.
-        </p>
       </section>
     </main>
 
@@ -213,7 +104,7 @@
 
     <footer id="contact" class="site-footer">
       <div class="footer-inner">
-        <p class="footer-label">06 / Let's connect</p>
+        <p class="footer-label">Let's connect</p>
 
         <h2 class="contact-heading">
           Good work begins with a
@@ -232,67 +123,97 @@
 
         <!-- Professional Contact Links -->
 
-        <div class="contact-links">
+        <!-- ========================================
+     PROFESSIONAL SOCIAL ICONS
+     ======================================== -->
+
+        <div class="social-links" aria-label="Professional profiles">
           <!-- LinkedIn -->
 
           <a
-            class="contact-link"
+            class="social-icon-link"
             href="https://www.linkedin.com/in/grace-emmanuella-adaugo-o/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn (opens in a new tab)"
+            title="LinkedIn"
           >
-            <div class="contact-link-info">
-              <strong>LinkedIn</strong>
-              <small>Professional experience</small>
-            </div>
-
-            <span aria-hidden="true">↗</span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 16 16"
+              fill="currentColor"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zM3.743 5.182c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248s-1.358.54-1.358 1.248c0 .694.521 1.248 1.327 1.248h.015zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.432.568-.879 1.232-.879.869 0 1.216.663 1.216 1.635v3.865h2.401V9.25c0-2.22-1.184-3.253-2.764-3.253-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169H6.25c.03.678 0 7.225 0 7.225h2.4z"
+              />
+            </svg>
           </a>
 
           <!-- Google Scholar -->
 
           <a
-            class="contact-link"
+            class="social-icon-link"
             href="https://scholar.google.com/citations?user=moli9m8AAAAJ&amp;hl=en"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Google Scholar (opens in a new tab)"
+            title="Google Scholar"
           >
-            <div class="contact-link-info">
-              <strong>Google Scholar</strong>
-              <small>Academic research</small>
-            </div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M22 10L12 4 2 10l10 6 10-6Z" />
 
-            <span aria-hidden="true">↗</span>
+              <path d="M6 12.5V18c3 3 9 3 12 0v-5.5" />
+
+              <path d="M22 10v7" />
+            </svg>
           </a>
 
           <!-- GitHub -->
 
           <a
-            class="contact-link"
+            class="social-icon-link"
             href="https://github.com/iamwovencodes"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub (opens in a new tab)"
+            title="GitHub"
           >
-            <div class="contact-link-info">
-              <strong>GitHub</strong>
-              <small>@iamwovencodes</small>
-            </div>
-
-            <span aria-hidden="true">↗</span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 16 16"
+              fill="currentColor"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"
+              />
+            </svg>
           </a>
         </div>
 
         <!-- Footer Navigation -->
 
         <nav class="footer-nav" aria-label="Footer navigation">
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
-          <a href="#research">Research</a>
-          <a href="#certifications">Certifications</a>
-          <a href="#presentations">Presentations</a>
+          <a href="about.html">About</a>
+
+          <a href="projects.html">Projects</a>
+
+          <a href="research.html">Research</a>
+
+          <a href="presentations.html">Presentations</a>
         </nav>
 
         <!-- Personal Wordmark -->
